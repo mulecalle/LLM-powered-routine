@@ -9,6 +9,9 @@ hero:
     alt: Muscle icon
   actions:
     - theme: brand
+      text: Oct
+      link: /month/26/oct/d1
+    - theme: alt
       text: Sep
       link: /month/26/sep/d1
     - theme: alt
