@@ -16,6 +16,13 @@ export default defineConfig({
     ],
 
     sidebar: [{
+        text: '2026 - Nov',
+        items: [
+            { text: 'Day 1 - PECHO Y BICEPS', link: '/month/26/nov/d1' },
+            { text: 'Day 2 - PIERNAS Y HOMBROS', link: '/month/26/nov/d2' },
+            { text: 'Day 3 - ESPALDA Y TRICEPS', link: '/month/26/nov/d3' },
+        ]
+        },{
         text: '2026 - Oct',
         items: [
             { text: 'Day 1 - PECHO Y BICEPS', link: '/month/26/oct/d1' },
