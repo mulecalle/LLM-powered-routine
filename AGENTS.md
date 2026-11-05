@@ -35,11 +35,11 @@ The standard split is three days:
 
 Use the following volume rule unless the user explicitly changes it:
 
-- Primary muscle group: four exercises with 4/4/4/3 sets.
-- Secondary muscle group: three exercises with 4/4/3 sets.
+- Primary muscle group: four exercises, each with four sets (4x4).
+- Secondary muscle group: three exercises, each with four sets (3x4).
 - Core and stretching are separate finishers and do not count toward either group.
 
-Each exercise must have a Markdown table whose number of repetition columns matches its set count. Use four working sets by default when the rule calls for four; use three when it calls for three.
+Each exercise must have a Markdown table whose number of repetition columns matches its set count. Every working exercise has four sets under this rule.
 
 ## Exercise-selection principles
 
@@ -92,4 +92,4 @@ Use three-set tables for three-set exercises and four-set tables for four-set ex
 
 For the next month, a concise user request can be:
 
-> Create the routine for `<month> <year>`. Review the relevant previous two or three months first. Keep the three-day split and the 4/4/4/3 primary plus 4/4/3 secondary set rule. My current goals, available equipment, running schedule, injuries or limitations, and exercises I want to keep or avoid are: `<details>`. Explain the proposed rotations, update the target month's three Markdown files, update `.vitepress/config.mts` and `index.md` with the new month, then validate all tables and links.
+> Create the routine for `<month> <year>`. Review the relevant previous two or three months first. Keep the three-day split and the 4x4 primary plus 3x4 secondary set rule. My current goals, available equipment, running schedule, injuries or limitations, and exercises I want to keep or avoid are: `<details>`. Explain the proposed rotations, update the target month's three Markdown files, update `.vitepress/config.mts` and `index.md` with the new month, then validate all tables and links.
